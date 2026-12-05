@@ -1,5 +1,7 @@
 # 首版验收
 
+[访问项目网站](https://zjdevo.github.io/organoidskills/)
+
 环境为 Windows x64、Python 3.12.9、CPU LiteRT 2.4.0。技能以合成材料走查；图像工具另用人工标注或原始公开 TIFF 验证。以下是该参数和数据子集上的结果。
 
 ## 二维明场与人工标注
