@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="OrganoidSkills 提供七个可用于 Codex 的类器官研究技能，以及本地二维与三维图像分析工具。">
+  <meta name="theme-color" content="#f8f7fc">
+  <link rel="canonical" href="https://zjdevo.github.io/organoidskills/">
+  <meta property="og:title" content="OrganoidSkills · 类器官研究技能库">
+  <meta property="og:description" content="七个 Codex 技能、二维和三维图像分析、安装指南与公开验证。">
+  <meta property="og:url" content="https://zjdevo.github.io/organoidskills/">
+  <meta property="og:image" content="https://zjdevo.github.io/organoidskills/assets/organoid-hero.webp">
+  <title>OrganoidSkills · 类器官研究技能库</title>
+  <link rel="icon" type="image/webp" href="assets/organoid-hero.webp">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" type="module"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-copy="skip">跳到主内容</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#main" aria-label="OrganoidSkills">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Organoid<span class="brand-tail">Skills</span></span>
+      </a>
+      <nav class="navigation" aria-label="主导航" data-label="navLabel">
+        <a href="#skills" data-copy="navSkills">技能目录</a>
+        <a href="#start" data-copy="navStart">快速开始</a>
+        <a href="#validation" data-copy="navValidation">验证结果</a>
+      </nav>
+      <div class="header-actions">
+        <button id="language" class="language" type="button" aria-label="Switch to English">EN</button>
+        <a class="external-button" href="https://github.com/zjdevo/organoidskills">GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <a class="release-link" href="https://github.com/zjdevo/organoidskills/releases/tag/0.0.01"><span class="release-dot" aria-hidden="true"></span> <span data-copy="release">首个版本 0.0.01</span></a>
+        <h1 id="hero-title" data-copy="heroTitle">类器官分析<br><em>从图像到证据</em></h1>
+        <p data-copy="heroText">用七个 Codex 技能梳理样本、图像和功能读数。用本地图像工具分析二维明场和三维荧光数据，保留每项结论的依据。</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#skills" data-copy="browse">浏览技能</a>
+          <a class="button secondary" href="#start" data-copy="install">查看安装</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <div class="micrograph"><img src="assets/organoid-hero.webp" width="1200" height="800" alt="深色背景中呈紫色荧光的类器官截面插图" data-alt="heroAlt" fetchpriority="high"></div>
+        <figcaption data-copy="heroCaption">类器官截面示意 · AI 生成插图</figcaption>
+      </figure>
+    </section>
+
+    <section id="skills" class="catalog section shell" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div><h2 id="catalog-title" data-copy="catalogTitle">技能目录</h2><p data-copy="catalogText">按器官或分析任务查找适合你的工作流。</p></div>
+        <div class="search-box">
+          <label class="visually-hidden" for="skill-search" data-copy="searchLabel">搜索技能</label>
+          <span class="search-icon" aria-hidden="true"></span>
+          <input type="search" id="skill-search" data-placeholder="searchPlaceholder" placeholder="搜索器官、任务或标志物" autocomplete="off">
+        </div>
+      </div>
+      <div class="filter-row">
+        <div id="filters" class="filters" role="group" aria-label="筛选技能" data-label="filterLabel">
+          <button type="button" data-filter="all" aria-pressed="true" data-copy="filterAll">全部</button>
+          <button type="button" data-filter="general" aria-pressed="false" data-copy="filterGeneral">通用分析</button>
+          <button type="button" data-filter="organ" aria-pressed="false" data-copy="filterOrgan">器官专属</button>
+        </div>
+        <p id="skill-count" class="count" role="status" aria-live="polite">7 个技能</p>
+      </div>
+      <div id="skill-grid" class="skill-grid"></div>
+      <noscript><p>可直接在 GitHub 阅读技能源码。<a href="https://github.com/zjdevo/organoidskills/tree/0.0.01/.agents/skills">浏览七个技能</a></p></noscript>
+    </section>
+
+    <section id="start" class="section start" aria-labelledby="start-title">
+      <div class="shell start-layout">
+        <div class="start-text">
+          <h2 id="start-title" data-copy="startTitle">在本地开始</h2>
+          <p data-copy="startText">克隆仓库后，在 Codex 中打开项目并调用技能。使用 Python 3.12 和 uv 运行本地图像分析。</p>
+          <a class="start-link" href="https://github.com/zjdevo/organoidskills/blob/0.0.01/README.md#安装与运行" data-local-href="installDocs" data-copy="fullGuide">打开完整指南</a>
+        </div>
+        <div class="terminal">
+          <div class="mode-tabs" id="mode-tabs" role="tablist" aria-label="命令示例" data-label="tabLabel">
+            <button type="button" role="tab" id="tab-install" data-mode="install" aria-selected="true" aria-controls="command-panel" data-copy="tabInstall">安装</button>
+            <button type="button" role="tab" id="tab-2d" data-mode="2d" aria-selected="false" aria-controls="command-panel" tabindex="-1" data-copy="tab2d">二维明场</button>
+            <button type="button" role="tab" id="tab-3d" data-mode="3d" aria-selected="false" aria-controls="command-panel" tabindex="-1" data-copy="tab3d">三维荧光</button>
+            <button type="button" role="tab" id="tab-mask" data-mode="mask" aria-selected="false" aria-controls="command-panel" tabindex="-1" data-copy="tabMask">导入掩膜</button>
+          </div>
+          <div id="command-panel" class="terminal-body" role="tabpanel" aria-labelledby="tab-install" tabindex="0">
+            <pre><code id="command-code">git clone https://github.com/zjdevo/organoidskills.git
+cd organoidskills
+uv sync --locked --python 3.12</code></pre>
+            <button id="copy-command" class="copy-button" type="button" data-copy="copy">复制命令</button>
+          </div>
+          <p id="command-help" class="command-help">从项目根目录运行后续命令。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="validation" class="section shell validation" aria-labelledby="validation-title">
+      <div class="section-heading">
+        <div><h2 id="validation-title" data-copy="validationTitle">公开数据验证</h2><p data-copy="validationText">二维明场实例分割 · 一对一匹配阈值 IoU ≥ 0.5</p></div>
+        <a class="text-link" href="https://github.com/zjdevo/organoidskills/blob/0.0.01/validation/README.md" data-copy="validationReport">查看验收记录</a>
+      </div>
+      <div class="validation-layout">
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th scope="col" data-copy="tableDataset">数据与参数</th><th scope="col" data-copy="tableFields">视野</th><th scope="col" data-copy="tableF1">实例 F1</th><th scope="col" data-copy="tableCount">计数 MAE</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" data-copy="rowGut">人肠道 · 默认</th><td>12</td><td>0.574</td><td>37.67</td></tr>
+              <tr><th scope="row" data-copy="rowGutMin">人肠道 · 最小尺寸设为 1</th><td>12</td><td>0.592</td><td>18.33</td></tr>
+              <tr><th scope="row" data-copy="rowBrainA">人脑 · Lab A</th><td>4</td><td>0.087</td><td>4.25</td></tr>
+              <tr><th scope="row" data-copy="rowBrainB">人脑 · Lab B</th><td>4</td><td>0.000</td><td>2.00</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <aside class="validation-note">
+          <h3 data-copy="validationNoteTitle">如何使用这些结果</h3>
+          <p data-copy="validation2d">密集肠道视野有明显漏检，两组脑类器官图像的自动计数表现较差。对相近条件，优先使用人工复核或本地验证过的掩膜。</p>
+          <p data-copy="validation3d">公开结肠和胰腺堆栈验证了原生三维流程。体积精度仍需配准的独立三维标注。</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div><a class="brand" href="#main"><span class="brand-mark" aria-hidden="true"></span><span>Organoid<span class="brand-tail">Skills</span></span></a><p data-copy="footerText">类器官研究技能与本地图像分析</p></div>
+      <div class="footer-links"><a href="https://github.com/zjdevo/organoidskills">GitHub</a><a href="https://github.com/zjdevo/organoidskills/releases/tag/0.0.01">Release 0.0.01</a><a href="https://github.com/zjdevo/organoidskills/blob/main/LICENSE">Apache 2.0</a></div>
+      <div class="document-languages"><span data-copy="docsLanguages">README 语言</span><a href="https://github.com/zjdevo/organoidskills/blob/main/README.md">简中</a><a href="https://github.com/zjdevo/organoidskills/blob/main/README_EN.md">EN</a><a href="https://github.com/zjdevo/organoidskills/blob/main/README_ES.md">ES</a><a href="https://github.com/zjdevo/organoidskills/blob/main/README_FR.md">FR</a><a href="https://github.com/zjdevo/organoidskills/blob/main/README_DE.md">DE</a><a href="https://github.com/zjdevo/organoidskills/blob/main/README_PT_BR.md">PT-BR</a><a href="https://github.com/zjdevo/organoidskills/blob/main/README_JA.md">日本語</a><a href="https://github.com/zjdevo/organoidskills/blob/main/README_KO.md">한국어</a></div>
+    </div>
+  </footer>
+
+  <dialog id="skill-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <form method="dialog" class="dialog-close"><button data-copy="close" type="submit">关闭</button></form>
+      <p id="dialog-id" class="skill-id"></p>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-summary" class="dialog-summary"></p>
+      <div class="dialog-section"><h3 data-copy="detailFocus">适合回答的问题</h3><ul id="dialog-focus"></ul></div>
+      <div class="dialog-section"><h3 data-copy="detailEvidence">所需证据</h3><p id="dialog-evidence"></p></div>
+      <div class="dialog-section"><h3 data-copy="detailPrompt">在 Codex 中使用</h3><pre><code id="dialog-prompt"></code></pre></div>
+      <div class="dialog-actions"><button id="copy-prompt" type="button" class="button primary" data-copy="copyPrompt">复制调用示例</button><a id="skill-source" class="button secondary" data-copy="source">阅读 SKILL.md</a><a id="skill-matrix" class="text-link" data-copy="matrix">证据判读</a></div>
+      <p id="dialog-feedback" class="copy-prompt-status" role="status" aria-live="polite" hidden></p>
+    </div>
+  </dialog>
+  <p id="feedback" class="feedback" role="status" aria-live="polite" hidden></p>
+</body>
+</html>
