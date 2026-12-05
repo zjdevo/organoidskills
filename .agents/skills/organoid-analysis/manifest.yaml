@@ -1,0 +1,26 @@
+name: organoid-analysis
+version: 0.1.0
+always_load:
+  - static/core/evidence.md
+axes:
+  organ:
+    notes: 已记录的来源用于选择工作流。一个请求可含多个器官，未知和混合样本逐样本处理。
+    values:
+      unknown: null
+      intestine: ../organoid-intestine/SKILL.md
+      liver: ../organoid-liver/SKILL.md
+      brain: ../organoid-brain/SKILL.md
+      kidney: ../organoid-kidney/SKILL.md
+      lung: ../organoid-lung/SKILL.md
+      pancreas: ../organoid-pancreas/SKILL.md
+  evidence:
+    notes: 按实际输入选择，可多选。器官矩阵按同一器官的对应证据行加载。
+    values:
+      image-or-mask: references/image-analysis.md
+      stain: static/core/evidence.md
+      expression-or-atlas: static/core/evidence.md
+      function: static/core/evidence.md
+references:
+  literature: references/literature-index.md
+  report: references/report-template.md
+
