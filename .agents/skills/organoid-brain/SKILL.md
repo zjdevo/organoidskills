@@ -5,7 +5,7 @@ description: Review brain organoid identity, morphology, maturity, and function 
 
 # 脑类器官
 
-1. 读 [共用证据规则](../organoid-analysis/static/core/evidence.md) 和 [脑判读矩阵](references/evidence-matrix.md)。核对样本记录并锁定需要回答的主张。此技能也可直接调用，来源仍需独立核查。
-2. 图像或掩膜输入按 [图像分析](../organoid-analysis/references/image-analysis.md) 处理。生物身份使用矩阵中适用的组合证据和参照，在 [文献索引](../organoid-analysis/references/literature-index.md) 核对证据边界。
-3. 按 [统一模板](../organoid-analysis/references/report-template.md) 报告分割与形态、器官或亚型、成熟度及功能。每项给出判定、样本证据、限制和下一项最能区分的证据。
+1. 记录声明脑区、组织阶段和取样层级。多脑区融合样本按已知区室判读。图像先按 [图像分析](../organoid-analysis/references/image-analysis.md) 核对，明场计数优先使用人工或本地验证过的标签。
+2. 查 [脑判读矩阵](references/evidence-matrix.md)。先核对神经组成和区域特征，再查空间层样结构、发育阶段匹配及应激。分别记录类器官图谱与原位参照的结果。无法区分区域时给到有依据的上一级身份。
+3. 区分单细胞兴奋性、群体同步、结构连接与回路功能。已有活动结果按实际观察的对象和读数报告。 [共用证据规则](../organoid-analysis/static/core/evidence.md) · [统一模板](../organoid-analysis/references/report-template.md)
 

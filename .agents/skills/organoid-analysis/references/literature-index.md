@@ -9,6 +9,7 @@
 | GEN-01 | 组织指南，*Essential Guidelines for Manufacturing and Application of Organoids*（2024） | General and QC recommendations。面向原代及干细胞来源模型，支持记录起始材料、组成和功能等质量维度。具体判据按模型和用途确定。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11170116/) |
 | GEN-02 | 委员会草案，ISO/CD 25430-2 | ISO 官网的 Scope 与状态。涉及非临床用途的人源类器官和制造质控，引用时保留 CD 草案版本。 [ISO 条目](https://www.iso.org/standard/91442.html) |
 | GEN-03 | 社区报告原则，*Guiding Principles: Reporting Elements for Gastrointestinal Organoid Research*（2026），PMID 41865835 | Boxes 1–5 与配套表。支持记录样本来源、培养构成、时间、读数和数据对应关系。GI 领域的报告原则可启发其他器官的元数据记录，器官判据仍用各自来源。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC13213672/) |
+| GEN-04 | 统计方法比较，Zimmerman 等（2021），DOI 10.1038/s41467-021-21038-1 | 单细胞研究的伪重复与组内相关性。用于区分细胞级观察和供体／样本级推断，具体实验单位仍取决于处理施加的位置。 [原文](https://www.nature.com/articles/s41467-021-21038-1) |
 
 ## 肠道
 
@@ -21,6 +22,7 @@
 | GI-05 | 原始比较，Finkbeiner 等（2015），DOI 10.1016/j.stemcr.2015.04.010 | 转录组成熟比较，涉及人 PSC 来源、胎儿和成人肠道参考。支持显式说明参照年龄和成熟度读数。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4471827/) |
 | GI-06 | 原始比较，Kraiczy 等（2019），DOI 10.1136/gutjnl-2017-314817 | 人肠上皮类器官的区域身份及发育相关甲基化；支持区域多特征比较。 [原文](https://gut.bmj.com/content/68/1/49) |
 | GI-07 | 学会标准，*Standard: Human intestinal organoids*（2023），DOI 10.1186/s13619-023-00168-5 | 定义和技术要求中的成分与标志物条目。该人源肠道质量文件的技术指标按应用场景解释。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10267020/) |
+| GI-08 | 原始研究，*PSC-derived intestinal organoids with apical-out orientation as a tool to study nutrient uptake, drug absorption and metabolism*（2023），DOI 10.3389/fmolb.2023.1102209 | 极性和摄取结果。为人 PSC 肠道模型提供顶端朝向的判读实例。功能读数依赖示踪物与上皮接触的方向。 [原文](https://www.frontiersin.org/journals/molecular-biosciences/articles/10.3389/fmolb.2023.1102209/full) |
 
 ## 肝胆
 
@@ -31,6 +33,7 @@
 | HEP-03 | 原始人组织图谱，Aizarani 等（2019），DOI 10.1038/s41586-019-1373-2 | 成人供体肝 EPCAM⁺ 群异质性、组织分区与模型比较。成人匹配证据不直接替代胎儿参考。 [原文](https://www.nature.com/articles/s41586-019-1373-2) |
 | HEP-04 | 原始研究，Huch 等（2015），DOI 10.1016/j.cell.2014.11.050 | Adult human liver 和 differentiation into hepatocytes 结果。起始成人胆道上皮样群和分化读数需分阶段解释。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC4313365/) |
 | HEP-05 | 原始研究，Hu 等（2018），DOI 10.1016/j.cell.2018.11.013 | 小鼠和人初级肝细胞来源模型及功能表征，需按物种、来源和阶段对照 HEP-04。 [原文](https://pubmed.ncbi.nlm.nih.gov/30500538/) |
+| HEP-06 | 原始比较，Rimland 等，DOI 10.1002/hep.31252 | 人胆道多个解剖来源的组织和对应体外模型比较。用于选择区域参考，并解释来源记录与培养后表型可能存在的差异。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC8641381/) |
 
 ## 脑
 
@@ -50,6 +53,7 @@
 | REN-03 | 原始单细胞比较，Wu 等（2018），DOI 10.1016/j.stem.2018.10.010 | PSC 衍生肾类器官方案、发育状态及非目标细胞。支持报告非肾群与参照匹配限制。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC6324730/) |
 | REN-04 | 原始研究，Uchimura 等（2020），DOI 10.1016/j.celrep.2020.108514 | Fig. 4 人 PSC 肾模型与另一方案的细胞类型和分化状态比较；支持区分远端样与集合管样群。 [原文](https://doi.org/10.1016/j.celrep.2020.108514) |
 | REN-05 | 原始人发育图谱，*Single-cell spatial mapping of human kidney development implicates the microenvironment in guiding cell fate decisions*（2026），DOI 10.1038/s41588-026-02665-0 | Fig. 1 与发育组织群空间图谱。按肾单位、输尿管芽及其他细胞谱系匹配，保留发育阶段和方法限制。 [原文](https://www.nature.com/articles/s41588-026-02665-0) |
+| REN-06 | 原始分类研究，*DevKidCC allows for robust classification and direct comparisons of kidney organoid datasets*（2022），PMID 35189942 | 人胎肾参考与多个类器官数据集的远端群分类。辅助核对 GATA3 阳性群和远端分类的参照依赖性。 [原文](https://pubmed.ncbi.nlm.nih.gov/35189942/) |
 
 ## 肺
 
@@ -59,6 +63,7 @@
 | PUL-02 | 原始研究，Yamamoto 等（2017），DOI 10.1038/nmeth.4448 | 人 iPSC 来源肺泡 AT2 模型及类器官表征。适用肺泡模型，不将肺泡表现外推至气道。 [原文](https://www.nature.com/articles/nmeth.4448) |
 | PUL-03 | 原始人组织整合图谱，Sikkema 等（2023），DOI 10.1038/s41591-023-02327-2 | HLCA 整合、注释及数据映射。核对组织区室、健康和疾病语境，用阶段对应数据检查未成熟样本。 [原文](https://www.nature.com/articles/s41591-023-02327-2) |
 | PUL-04 | 原始人组织图谱，Travaglini 等（2020），DOI 10.1038/s41586-020-2922-4 | 人肺转录图谱、多解剖部位单细胞注释与组织定位。用于基底、纤毛、分泌、肺泡等群的交叉参考。 [原文](https://www.nature.com/articles/s41586-020-2922-4) |
+| PUL-05 | 原始比较，*Generation of human alveolar epithelial type I cells from pluripotent stem cells*（2024），DOI 10.1016/j.stem.2024.03.017 | 人原代 AT1 转录参考与 PSC 衍生 AT1 样细胞的比较。用于核对肺泡亚型标志的特异性，配合组织定位及阶段参考。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC11147407/) |
 
 ## 胰腺
 
@@ -68,6 +73,7 @@
 | PAN-02 | 原始研究，Hohwieler 等（2017），DOI 10.1136/gutjnl-2016-312423 | 人 PSC 衍生腺泡／导管类器官中谱系标志和组织表征。适用所报告的模型阶段和起始细胞。 [原文](https://doi.org/10.1136/gutjnl-2016-312423) |
 | PAN-03 | 原始研究，Veres 等（2019），DOI 10.1038/s41586-019-1168-5 | 人体外 β 细胞分化时间序列、细胞身份和非目标群。分开解释标志物组成、发育状态与功能读数。 [原文](https://www.nature.com/articles/s41586-019-1168-5) |
 | PAN-04 | 原始组织图谱，Baron 等（2016），DOI 10.1016/j.cels.2016.08.011 | 人和小鼠胰腺单细胞图谱中的外分泌与内分泌群。跨物种数据各自匹配。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC5228327/) |
+| PAN-05 | 原始研究，Tiriac 等（2018），DOI 10.1158/2159-8290.CD-18-0349 | 人胰腺患者来源类器官库和部分匹配亲本肿瘤的分子比较。此处用于样本来源核对和培养物表型判读。 [原文](https://escholarship.org/uc/item/50b3r2ms) |
 
 ## 成像与数据
 
@@ -80,4 +86,5 @@
 | IMG-05 | 数据集，Schröter 等脑类器官 | 64 个可追踪样本、4 个克隆、两实验室明场数据；人工掩膜支持跨数据源比较，重复时间点不当作独立类器官。 [数据](https://zenodo.org/records/10301912) |
 | IMG-06 | 数据集，OrgLine | 多种二维器官及成像来源，检查子集中的标签种类与原始出处后用于基准。 [数据](https://zenodo.org/records/16355179) |
 | IMG-07 | 数据集与原始研究，Lefferts 等，DOI 10.1038/s42003-024-05966-4 | 人肠类器官的原始明场及逐对象标注。公开 eval 子集可检验密集视野下的计数和掩膜匹配。 [原文](https://pmc.ncbi.nlm.nih.gov/articles/PMC10937908/) · [数据](https://zenodo.org/records/10278229) |
+| IMG-08 | 评价方法框架，Maier-Hein 等（2024），DOI 10.1038/s41592-023-02151-z | 实例分割的任务分类与指标选择。支持共同报告检测与边界表现，并按样本和任务考虑计数误差及分割比例。 [原文](https://www.nature.com/articles/s41592-023-02151-z) |
 

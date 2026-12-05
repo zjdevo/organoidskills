@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "organoidskills"
-version = "0.1.0"
+version = "0.0.01"
 description = "Local 2D and 3D organoid image analysis for research"
 requires-python = ">=3.12,<3.13"
 dependencies = [

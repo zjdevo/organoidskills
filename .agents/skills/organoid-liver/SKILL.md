@@ -5,7 +5,7 @@ description: Review liver organoid identity, morphology, maturity, and function 
 
 # 肝脏类器官
 
-1. 读 [共用证据规则](../organoid-analysis/static/core/evidence.md) 和 [肝脏判读矩阵](references/evidence-matrix.md)。核对样本记录并锁定需要回答的主张。此技能也可直接调用，来源仍需独立核查。
-2. 图像或掩膜输入按 [图像分析](../organoid-analysis/references/image-analysis.md) 处理。生物身份使用矩阵中适用的组合证据和参照，在 [文献索引](../organoid-analysis/references/literature-index.md) 核对证据边界。
-3. 按 [统一模板](../organoid-analysis/references/report-template.md) 报告分割与形态、器官或亚型、成熟度及功能。每项给出判定、样本证据、限制和下一项最能区分的证据。
+1. 从样本记录识别解剖来源、起始细胞及扩增或分化阶段。将肝细胞样、胆管样、混合或未定作为可检验的解释。需要处理图像时用 [图像分析](../organoid-analysis/references/image-analysis.md) 描述结构和候选掩膜。
+2. 用 [肝脏判读矩阵](references/evidence-matrix.md) 核对表达、空间区室与人肝发育或成人参考。遇到肝胆两套标志物，先确定观察来自同细胞、同对象不同区还是混池。只有共享导管标志时，把解剖来源或配套组织图谱放在优先核查位。
+3. 按具体能力报告白蛋白分泌、代谢和管腔相关转运。声明成熟度时给出参照的年龄、测定条件和归一化，保留相反的可比读数。 [共用证据规则](../organoid-analysis/static/core/evidence.md) · [统一模板](../organoid-analysis/references/report-template.md)
 

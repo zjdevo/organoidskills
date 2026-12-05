@@ -9,5 +9,11 @@
 | AT1 样成分 | AGER、PDPN、HOPX 等联合观察，结合定位和同阶段 AT1 参考。 | 部分标志在未成熟或其他细胞中重叠。与 AT2 或过渡群分开，保留未定细胞。 |
 | 成熟度与功能 | 汇报气道纤毛运动或肺泡表面活性物质相关已有读数；记录读数单位、参照、极性、重复和各群在组织中的覆盖。 | 气道读数不能外推到肺泡。将纤毛存在与摆动、表达和分泌分别描述。 |
 
-参考 [PUL-01 至 PUL-04](../../organoid-analysis/references/literature-index.md#肺)。
+## 区室和功能的鉴别
+
+- **气道、肺泡和过渡群。** 先记录取材部位及 PSC 或组织来源。气道基底群、分泌群和纤毛群各给自己的标志与空间定位。肺泡群按 AT2 和 AT1 的成套证据观察。相邻的 SFTPC 和 AGER 信号可见于不同细胞，只有确认同细胞并排除双细胞和定位误判时，才描述双阳性候选及其阶段参照。应激、损伤和单一标志的背景表达可能改变匹配结果。 [PUL-01 至 PUL-05](../../organoid-analysis/references/literature-index.md#肺)
+- **形态和覆盖。** 分支与腔样形态可辅助定位观察区域。肺泡样或气道样身份需要相应谱系证据。比较样本时记录每个谱系的分母，包括染色所覆盖的上皮区域，或者通过质控并有足够信号的细胞。低质量或未分配群单列。 [PUL-03、PUL-04](../../organoid-analysis/references/literature-index.md#肺)
+- **静态和动态读数。** FOXJ1 和纤毛定位支持纤毛细胞身份，有视频时按采样时间及已有背景对照描述是否观察到摆动。若有清除或运输主张，再查颗粒位移或流向等读数。SFTPC、ABCA3 或层板小体样结构支持所观察的 AT2 特征，若声称向外分泌，查看对应分子、上清或腔区室、空白和归一化。 [PUL-01、PUL-02、PUL-05](../../organoid-analysis/references/literature-index.md#肺)
+
+文献范围见 [PUL-01 至 PUL-05](../../organoid-analysis/references/literature-index.md#肺)。
 

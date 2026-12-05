@@ -5,7 +5,7 @@ description: Review kidney organoid identity, morphology, maturity, and function
 
 # 肾类器官
 
-1. 读 [共用证据规则](../organoid-analysis/static/core/evidence.md) 和 [肾判读矩阵](references/evidence-matrix.md)。核对样本记录并锁定需要回答的主张。此技能也可直接调用，来源仍需独立核查。
-2. 图像或掩膜输入按 [图像分析](../organoid-analysis/references/image-analysis.md) 处理。生物身份使用矩阵中适用的组合证据和参照，在 [文献索引](../organoid-analysis/references/literature-index.md) 核对证据边界。
-3. 按 [统一模板](../organoid-analysis/references/report-template.md) 报告分割与形态、器官或亚型、成熟度及功能。每项给出判定、样本证据、限制和下一项最能区分的证据。
+1. 核对用户询问的是肾单位细胞、某个小管节段、集合系统连接，还是功能。整类器官和小球样／管样结构采用各自的观察单位。需要图像定量时读 [图像分析](../organoid-analysis/references/image-analysis.md)。
+2. 按 [肾判读矩阵](references/evidence-matrix.md) 匹配发育阶段。先判节段及可能的非目标群，再根据串联切片或堆栈检查连续性。对 GATA3 阳性远端区域保留远端肾单位和集合系统两个解释，直到有匹配参照或空间关系将两者区分。
+3. 功能结果限定到测得的节段、区室和方向。将摄取、定向转运及滤过的结论分别与相应读数关联。 [共用证据规则](../organoid-analysis/static/core/evidence.md) · [统一模板](../organoid-analysis/references/report-template.md)
 

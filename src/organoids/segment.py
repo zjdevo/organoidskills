@@ -40,7 +40,7 @@ def install_model(path: Path) -> None:
         check_model(path)
         return
     path.parent.mkdir(parents=True, exist_ok=True)
-    request = Request(MODEL_URL, headers={"User-Agent": "organoidskills/0.1"})
+    request = Request(MODEL_URL, headers={"User-Agent": "organoidskills"})
     with NamedTemporaryFile(dir=path.parent, prefix="model-", suffix=".tmp", delete=False) as download:
         staging = Path(download.name)
     try:

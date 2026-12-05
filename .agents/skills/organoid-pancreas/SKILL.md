@@ -5,7 +5,7 @@ description: Review pancreas organoid identity, morphology, maturity, and functi
 
 # 胰腺类器官
 
-1. 读 [共用证据规则](../organoid-analysis/static/core/evidence.md) 和 [胰腺判读矩阵](references/evidence-matrix.md)。核对样本记录并锁定需要回答的主张。此技能也可直接调用，来源仍需独立核查。
-2. 图像或掩膜输入按 [图像分析](../organoid-analysis/references/image-analysis.md) 处理。生物身份使用矩阵中适用的组合证据和参照，在 [文献索引](../organoid-analysis/references/literature-index.md) 核对证据边界。
-3. 按 [统一模板](../organoid-analysis/references/report-template.md) 报告分割与形态、器官或亚型、成熟度及功能。每项给出判定、样本证据、限制和下一项最能区分的证据。
+1. 先确认模型和具体问题。外分泌模型查导管／腺泡身份，内分泌模型查激素谱与刺激响应，肿瘤来源模型查病理和亲本肿瘤匹配。形态观察按 [图像分析](../organoid-analysis/references/image-analysis.md) 处理。
+2. 用 [胰腺判读矩阵](references/evidence-matrix.md) 区分导管、腺泡、内分泌和非目标群。跨组织共享标志需结合解剖记录或匹配图谱。肿瘤来源和当前培养物的肿瘤细胞组成按各自证据判断。
+3. β 样功能报告注明测定的是胰岛素还是 C 肽，以及配对的基线与刺激、时间相位、归一化及参照。将细胞级身份与池级分泌关联到可证实的层级。 [共用证据规则](../organoid-analysis/static/core/evidence.md) · [统一模板](../organoid-analysis/references/report-template.md)
 

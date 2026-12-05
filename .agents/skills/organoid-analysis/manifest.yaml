@@ -1,10 +1,10 @@
 name: organoid-analysis
-version: 0.1.0
+version: "0.0.01"
 always_load:
   - static/core/evidence.md
 axes:
   organ:
-    notes: 已记录的来源用于选择工作流。一个请求可含多个器官，未知和混合样本逐样本处理。
+    notes: 声明来源用于路由。按样本或有空间证据的区室处理多个器官，来源未定时保留 unknown 并按需查鉴别条目。
     values:
       unknown: null
       intestine: ../organoid-intestine/SKILL.md
@@ -14,7 +14,7 @@ axes:
       lung: ../organoid-lung/SKILL.md
       pancreas: ../organoid-pancreas/SKILL.md
   evidence:
-    notes: 按实际输入选择，可多选。器官矩阵按同一器官的对应证据行加载。
+    notes: 可多选。对应病例的器官矩阵行给出组织特异证据，共用规则处理样本关联、对照、分母和冲突。
     values:
       image-or-mask: references/image-analysis.md
       stain: static/core/evidence.md

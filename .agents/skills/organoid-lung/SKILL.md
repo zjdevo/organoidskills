@@ -5,7 +5,7 @@ description: Review lung organoid identity, morphology, maturity, and function i
 
 # 肺类器官
 
-1. 读 [共用证据规则](../organoid-analysis/static/core/evidence.md) 和 [肺判读矩阵](references/evidence-matrix.md)。核对样本记录并锁定需要回答的主张。此技能也可直接调用，来源仍需独立核查。
-2. 图像或掩膜输入按 [图像分析](../organoid-analysis/references/image-analysis.md) 处理。生物身份使用矩阵中适用的组合证据和参照，在 [文献索引](../organoid-analysis/references/literature-index.md) 核对证据边界。
-3. 按 [统一模板](../organoid-analysis/references/report-template.md) 报告分割与形态、器官或亚型、成熟度及功能。每项给出判定、样本证据、限制和下一项最能区分的证据。
+1. 核对近端／远端来源、发育阶段和用户问的是肺身份、气道／肺泡区室，还是 AT1／AT2 状态。囊泡或分支先按 [图像分析](../organoid-analysis/references/image-analysis.md) 描述和量化。
+2. 用 [肺判读矩阵](references/evidence-matrix.md) 分别核对气道、AT1、AT2 及过渡群的成套证据，匹配区域、物种和阶段。共享标志或单个阳性细胞只能支持同粒度的表型线索。若声称某谱系丰富，注明细胞或区域的分母及覆盖。
+3. 将静态结构与动态读数分别定位。检查纤毛摆动或上皮运输、表面活性物质相关结构或分泌的对照，按实测能力报告。 [共用证据规则](../organoid-analysis/static/core/evidence.md) · [统一模板](../organoid-analysis/references/report-template.md)
 
