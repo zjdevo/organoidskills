@@ -1,6 +1,6 @@
 # OrganoidSkills
 
-**简体中文** | [English](README_EN.md)
+**简体中文** | [English](README_EN.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Português (Brasil)](README_PT_BR.md) | [日本語](README_JA.md) | [한국어](README_KO.md)
 
 用于类器官研究的 Codex 技能和本地图像分析工具。项目把自动分割与生物身份判断分开。图像工具交付候选掩膜与形态量化，技能结合样本来源、染色、表达、参考图谱和功能数据给出可核查的判断。
 
