@@ -1,5 +1,7 @@
 # OrganoidSkills
 
+Une collection de compétences permettant à l’IA d’interpréter et d’analyser les images et les données d’imagerie d’organoïdes pour la recherche scientifique.
+
 [Visiter le site web](https://zjdevo.github.io/organoidskills/)
 
 [简体中文](README.md) | [English](README_EN.md) | [Español](README_ES.md) | **Français** | [Deutsch](README_DE.md) | [Português (Brasil)](README_PT_BR.md) | [日本語](README_JA.md) | [한국어](README_KO.md)

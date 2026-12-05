@@ -1,5 +1,7 @@
 # OrganoidSkills
 
+Eine Sammlung von Fähigkeiten, mit denen KI Organoidbilder und bildgebende Daten für die wissenschaftliche Forschung interpretieren und analysieren kann.
+
 [Website besuchen](https://zjdevo.github.io/organoidskills/)
 
 [简体中文](README.md) | [English](README_EN.md) | [Español](README_ES.md) | [Français](README_FR.md) | **Deutsch** | [Português (Brasil)](README_PT_BR.md) | [日本語](README_JA.md) | [한국어](README_KO.md)

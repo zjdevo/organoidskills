@@ -1,5 +1,7 @@
 # OrganoidSkills
 
+オルガノイドの画像・イメージングデータを科学研究のために解釈・解析する能力をAIに付与するスキル集です。
+
 [公式サイトを見る](https://zjdevo.github.io/organoidskills/)
 
 [简体中文](README.md) | [English](README_EN.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Português (Brasil)](README_PT_BR.md) | **日本語** | [한국어](README_KO.md)

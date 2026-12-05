@@ -1,5 +1,7 @@
 # OrganoidSkills
 
+과학 연구를 위해 오가노이드 이미지와 영상 데이터를 해석하고 분석하는 능력을 AI에 제공하는 스킬 모음입니다.
+
 [프로젝트 웹사이트 방문](https://zjdevo.github.io/organoidskills/)
 
 [简体中文](README.md) | [English](README_EN.md) | [Español](README_ES.md) | [Français](README_FR.md) | [Deutsch](README_DE.md) | [Português (Brasil)](README_PT_BR.md) | [日本語](README_JA.md) | **한국어**
